@@ -20,6 +20,11 @@
       "name": "wedding-album-curator",
       "source": "./plugins/wedding-album-curator",
       "description": "Local-first wedding album curation app: pick ~500 album photos from thousands with face grouping, quality checks, similar shots and explainable selection (English/Hebrew)"
+    },
+    {
+      "name": "network-check",
+      "source": "./plugins/network-check",
+      "description": "Diagnose a slow or broken internet connection on macOS layer by layer: Wi-Fi signal, router, ISP, DNS, captive portal, proxy, HTTPS and speed"
     }
   ]
 }
