@@ -1,0 +1,17 @@
+{
+  "name": "network-check",
+  "description": "Diagnose a slow or broken internet connection on macOS layer by layer: Wi-Fi signal, router, ISP, DNS, captive portal, proxy, HTTPS and speed",
+  "version": "0.1.0",
+  "author": {
+    "name": "Adir Solomon",
+    "email": "goodadir@gmail.com"
+  },
+  "repository": "https://github.com/adirso/skills",
+  "keywords": [
+    "network",
+    "wifi",
+    "internet",
+    "diagnostics",
+    "macos"
+  ]
+}
